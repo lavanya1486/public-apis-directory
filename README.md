@@ -213,6 +213,7 @@ Most "public API" lists are either outdated, unorganized, or missing key info (d
 | [Steam Web API](https://steamcommunity.com/dev) | Steam game and user data | API Key | Yes | Unknown |
 | [IGDB](https://api-docs.igdb.com/) | Internet Game Database - detailed game metadata | OAuth | Yes | Unknown |
 | [Giant Bomb](https://www.giantbomb.com/api/) | Video game wiki data and reviews | API Key | Yes | Unknown |
+| [TypeMatchup](https://www.typematchup.org/openapi.json) | Pokémon type weaknesses, damage multipliers and species lookups | None | Yes | No |
 
 ## 🗺 Geocoding, Location & Maps
 
