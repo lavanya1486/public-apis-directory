@@ -140,6 +140,7 @@ Most "public API" lists are either outdated, unorganized, or missing key info (d
 | [Etherscan](https://docs.etherscan.io/) | Ethereum blockchain explorer data | API Key | Yes | Unknown |
 | [Binance Public API](https://binance-docs.github.io/apidocs/spot/en/) | Live crypto market/order-book data | None/API Key | Yes | Unknown |
 | [CoinLore](https://www.coinlore.com/cryptocurrency-data-api) | Free crypto market data, no key required | None | Yes | Unknown |
+| [Melega Space Public Read API (Beta)](https://www.melega.space/developers) | Public Web3 platform catalogue and component status | None | Yes | Yes |
 
 ## 💱 Currency & Finance
 
