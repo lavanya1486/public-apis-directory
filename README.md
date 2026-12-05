@@ -232,6 +232,7 @@ Most "public API" lists are either outdated, unorganized, or missing key info (d
 |---|---|---|---|---|
 | [data.gov](https://api.data.gov/) | US government open data catalog | API Key | Yes | Unknown |
 | [data.gov.in](https://data.gov.in/apis) | Indian government open data catalog | API Key | Yes | Unknown |
+| [Fonsora Data Catalog](https://fonsora.net/agents/) | Search public statistical editions, inspect their sources and query open observations | None | Yes | Unknown |
 | [UK Government API Catalogue](https://www.api.gov.uk/) | UK government open APIs | Varies | Yes | Unknown |
 | [World Bank](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) | Global economic/development data | None | Yes | Yes |
 | [UN Data](https://data.un.org/Host.aspx?Content=API) | United Nations statistical data | None | Yes | Unknown |
