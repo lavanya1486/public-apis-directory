@@ -160,6 +160,7 @@ Most "public API" lists are either outdated, unorganized, or missing key info (d
 | [IP-API](https://ip-api.com/) | Geolocation from IP address | None | No (paid for HTTPS) | Yes |
 | [ipify](https://www.ipify.org/) | Get your public IP address | None | Yes | Yes |
 | [Diffbot](https://www.diffbot.com/) | Extract structured data from web pages | API Key | Yes | Unknown |
+| [FairValid](https://fairvalid.com/help/api) | Verify supplied email addresses and bulk lists; account and monthly shared credit limits apply | Bearer API key | Yes | Unknown |
 | [urlscan.io](https://urlscan.io/about-api/) | Scan and analyze websites | API Key | Yes | Unknown |
 | [JSONBin.io](https://jsonbin.io/) | Free JSON storage/hosting for prototypes | API Key | Yes | Yes |
 | [httpbin](https://httpbin.org/) | Test HTTP requests and responses | None | Yes | Yes |
