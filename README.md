@@ -163,6 +163,7 @@ Most "public API" lists are either outdated, unorganized, or missing key info (d
 | [urlscan.io](https://urlscan.io/about-api/) | Scan and analyze websites | API Key | Yes | Unknown |
 | [JSONBin.io](https://jsonbin.io/) | Free JSON storage/hosting for prototypes | API Key | Yes | Yes |
 | [httpbin](https://httpbin.org/) | Test HTTP requests and responses | None | Yes | Yes |
+| [NeoMundi Evidence Verification](https://github.com/neomundi-io/neomundi-evidence-gateway#check-it-yourself) | Verify the signature and payload hash of an issued AI measurement record | None | Yes | Yes |
 
 ## 🔤 Dictionaries & Language
 
