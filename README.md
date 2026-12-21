@@ -334,6 +334,7 @@ Most "public API" lists are either outdated, unorganized, or missing key info (d
 
 | API | Description | Auth | HTTPS | CORS |
 |---|---|---|---|---|
+| [B2B Influencers](https://b2binfluencer.marketing/for-agents/) | Search LinkedIn, YouTube and X creators by topic and follower range | None | Yes | Yes |
 | [Reddit API](https://www.reddit.com/dev/api/) | Posts, comments, subreddits | OAuth | Yes | Unknown |
 | [X (Twitter) API](https://developer.x.com/en/docs) | Tweets, users, trends | OAuth | Yes | Unknown |
 | [Discord API](https://discord.com/developers/docs/intro) | Bots, servers, messages | OAuth | Yes | Unknown |
